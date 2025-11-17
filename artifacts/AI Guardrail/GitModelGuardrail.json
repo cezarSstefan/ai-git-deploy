@@ -1,0 +1,22 @@
+{
+	"id": "b68aa2f5-b8c3-f011-8194-000d3ab36af7",
+	"createdAt": "2025-11-17T13:26:09.120Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {},
+	"name": "GitModelGuardrail",
+	"ver": "25.11.17.1326",
+	"version": null,
+	"description": null,
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"model": "d3d1f9e5-b8c3-f011-8194-000d3ab36af7",
+	"script": null,
+	"rulesengine": null,
+	"type": "llm",
+	"prompts": [
+		{
+			"id": "ecc8b6fc-b8c3-f011-8194-000d3ab36af7",
+			"name": "ECC8B6FC-B8C3-F011-8194-000D3AB36AF7",
+			"ver": "25.11.17.1326"
+		}
+	]
+}

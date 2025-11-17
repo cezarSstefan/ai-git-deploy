@@ -1,0 +1,114 @@
+{
+	"id": "2a3e0025-b9c3-f011-8194-000d3ab36af7",
+	"createdAt": "2025-11-17T13:27:21.576Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"modelConfig": {
+			"response_format": "text",
+			"temperature": 1,
+			"schema": {}
+		},
+		"vectorConfig": {
+			"k": 3,
+			"threshold": 0.8
+		},
+		"onlyMetadata": false,
+		"provider": {},
+		"maxSteps": 2
+	},
+	"name": "GitAgent",
+	"ver": "25.11.17.1327",
+	"version": null,
+	"description": null,
+	"package": "c4080a31-acc3-f011-8194-000d3ab36af7",
+	"model": "d3d1f9e5-b8c3-f011-8194-000d3ab36af7",
+	"localMCPConnections": [],
+	"remoteMCPConnections": [
+		{
+			"id": "6eda4c24-a8b8-f011-8e61-002248a010fd",
+			"name": "Geko-Test2",
+			"ver": "25.11.17.1207"
+		}
+	],
+	"roles": [],
+	"tools": [
+		{
+			"id": "dba56d38-adc3-f011-8194-000d3ab36af7",
+			"name": "Git-WebSearch-Inteface",
+			"ver": "25.11.17.1202"
+		},
+		{
+			"id": "7b45f85c-acc3-f011-8194-000d3ab36af7",
+			"name": "Git-Script-Interface",
+			"ver": "25.11.17.1156"
+		},
+		{
+			"id": "68190fcd-acc3-f011-8194-000d3ab36af7",
+			"name": "Git-PDF-Inteface",
+			"ver": "25.11.17.1159"
+		},
+		{
+			"id": "63ae0819-adc3-f011-8194-000d3ab36af7",
+			"name": "Git-Table-Inteface",
+			"ver": "25.11.17.1201"
+		},
+		{
+			"id": "4ad6264d-acc3-f011-8194-000d3ab36af7",
+			"name": "Git-API-Inteface",
+			"ver": "25.11.17.1155"
+		},
+		{
+			"id": "0df8a07a-acc3-f011-8194-000d3ab36af7",
+			"name": "Git-Email-Inteface",
+			"ver": "25.11.17.1157"
+		}
+	],
+	"tableSources": [
+		{
+			"id": "5ee4b0ea-acc3-f011-8194-000d3ab36af7",
+			"name": "tickets",
+			"ver": "25.11.17.1212"
+		}
+	],
+	"outputGuardrailsMap": [
+		{
+			"agentID": "2A3E0025-B9C3-F011-8194-000D3AB36AF7",
+			"guardrailID": "1848CECB-7EC1-F011-8195-002248996C70",
+			"position": 2
+		},
+		{
+			"agentID": "2A3E0025-B9C3-F011-8194-000D3AB36AF7",
+			"guardrailID": "87A38FF0-4BAB-F011-8E61-000D3AB674A1",
+			"position": 1
+		},
+		{
+			"agentID": "2A3E0025-B9C3-F011-8194-000D3AB36AF7",
+			"guardrailID": "B68AA2F5-B8C3-F011-8194-000D3AB36AF7",
+			"position": 0
+		}
+	],
+	"inputGuardrailsMap": [
+		{
+			"agentID": "2A3E0025-B9C3-F011-8194-000D3AB36AF7",
+			"guardrailID": "1848CECB-7EC1-F011-8195-002248996C70",
+			"position": 2
+		},
+		{
+			"agentID": "2A3E0025-B9C3-F011-8194-000D3AB36AF7",
+			"guardrailID": "87A38FF0-4BAB-F011-8E61-000D3AB674A1",
+			"position": 1
+		},
+		{
+			"agentID": "2A3E0025-B9C3-F011-8194-000D3AB36AF7",
+			"guardrailID": "B68AA2F5-B8C3-F011-8194-000D3AB36AF7",
+			"position": 0
+		}
+	],
+	"prompts": [
+		{
+			"id": "324d9b39-b9c3-f011-8194-000d3ab36af7",
+			"name": "324D9B39-B9C3-F011-8194-000D3AB36AF7",
+			"ver": "25.11.17.1327"
+		}
+	]
+}
